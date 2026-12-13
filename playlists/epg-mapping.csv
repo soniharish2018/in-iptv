@@ -122,12 +122,12 @@ CNNNews18.in,CNN News 18,492,CNN NEWS18,jiotv,exact
 Colors.in,Colors,144,Colors HD,jiotv,exact
 ColorsCineplex.in,Colors Cineplex,1477,Colors Cineplex HD,jiotv,exact
 ColorsGujarati.in,Colors Gujarati,196,Colors Gujarati,jiotv,exact
-ColorsKannada.in,Colors Kannada,757,Colors Kannada HD,jiotv,exact
-ColorsMarathi.in,Colors Marathi,1326,Colors Marathi SD,jiotv,exact
+ColorsKannada.in,Colors Kannada,1370,Colors Kannada SD,jiotv,exact
+ColorsMarathi.in,Colors Marathi,755,Colors Marathi HD,jiotv,exact
 ColorsMENA.in,Colors MENA,,,,none
 ColorsRishteyAmericas.in,Colors Rishtey Americas,,,,none
 ColorsSuper.in,Colors Super,785,Colors Super,jiotv,exact
-ColorsTamil.in,Colors Tamil,1371,Colors Tamil,jiotv,exact
+ColorsTamil.in,Colors Tamil,429,Colors Tamil HD,jiotv,exact
 CTV.in,CTV,,,,none
 CTVNAKDPlus.in,CTVN AKD Plus,1260,Ctvn Akd Plus,jiotv,exact
 CVREnglish.in,CVR English,787,CVR English,jiotv,exact
@@ -161,7 +161,6 @@ DDMizoram.in,DD Mizoram,,,,none
 DDNational.in,DD National,202,DD National,jiotv,exact
 DDNews.in,DD News,203,DD News,jiotv,exact
 DDOdia.in,DD Odia,,,,none
-DDPunjabi.in,DD Punjabi,715,DD Punjabi,jiotv,exact
 DDRajasthan.in,DD Rajasthan,538,DD Rajasthan (Jaipur),jiotv,exact
 DDSahyadri.in,DD Sahyadri,695,DD Sahayadri,jiotv,fuzzy
 DDSports.in,DD Sports,204,DD Sports,jiotv,exact
@@ -205,7 +204,7 @@ ETVJosh.in,ETV Josh,3560,ETV Josh,jiotv,exact
 ETVLife.in,ETV Life,570,ETV Life,jiotv,exact
 ETVMusic.in,ETV Music,565,ETV Music,jiotv,exact
 ETVNews.in,ETV News,3558,ETV News,jiotv,exact
-ETVPlus.in,ETV Plus,2956,ETV Plus HD,jiotv,exact
+ETVPlus.in,ETV Plus,692,ETV Plus,jiotv,exact
 ETVTelangana.in,ETV Telangana,630,ETV Telangana,jiotv,exact
 ETVTelugu.in,ETV Telugu,629,ETV Telugu,jiotv,exact
 FaktMarathi.in,Fakt Marathi,738,Fakt Marathi,jiotv,exact
@@ -253,7 +252,7 @@ HighNews.in,High News,,,,none
 HindiHits.in,Hindi Hits,,,,none
 HindiKhabar.in,Hindi Khabar,808,Hindi Khabar,jiotv,exact
 HinduDharmam.in,Hindu Dharmam,955,Hindu Dharmam,jiotv,exact
-HistoryTV18.in,History TV18,146,History TV18 HD,jiotv,exact
+HistoryTV18.in,History TV18,1471,History TV18,jiotv,exact
 HMTV.in,HMTV,665,HM TV,jiotv,exact
 HNN24x7.in,HNN 24x7,2021,HNN 24x7,jiotv,exact
 HopeChannelIndia.in,Hope Channel India,,,,none
@@ -285,7 +284,6 @@ IsaiAruvi.in,Isai Aruvi,,,,none
 IshwarBhaktiTV.in,Ishwar Bhakti TV,,,,none
 JaiMaharashtra.in,Jai Maharashtra,1394,Jai Maharashtra,jiotv,exact
 JaihindTV.in,Jaihind TV,465,Jaihind tv,jiotv,exact
-JalshaMovies.in,Jalsha Movies,457,Jalsha Movies HD,jiotv,exact
 JanTV.in,Jan TV,768,Jan TV,jiotv,exact
 JanamTV.in,Janam TV,810,Janam TV,jiotv,exact
 JantaTV.in,Janta TV,880,Janta TV,jiotv,exact
@@ -307,7 +305,6 @@ KairaliWe.in,Kairali We,731,Kairali WE TV,jiotv,exact
 KalaignarMurasu.in,Kalaignar Murasu,,,,none
 KalaignarSeithigal.in,Kalaignar Seithigal,1210,Kalaignar Seithigal,jiotv,exact
 KalaignarTV.in,Kalaignar TV,1209,Kalaignar TV,jiotv,exact
-KalikaTV.in,Kalika TV,,,,none
 KalingaTV.in,Kalinga TV,781,Kalinga TV,jiotv,exact
 KanakNews.in,Kanak News,718,Kanak News,jiotv,exact
 KannurVision.in,Kannur Vision,,,,none
@@ -423,7 +420,6 @@ News24.in,News 24,501,News 24,jiotv,exact
 News24MPChhattisgarh.in,News 24 MP & Chhattisgarh,,,,none
 News7Tamil.in,News 7 Tamil,673,News7 Tamil,jiotv,exact
 NewsCapitalGujarat.in,News Capital Gujarat,3058,News Capital Gujarat,jiotv,exact
-NewsCapitalMarket.in,News Capital Market,3584,News Capital Market,jiotv,exact
 NewsDaily24.in,News Daily 24,,,,none
 NewsHour.in,News Hour,3017,News Hour,jiotv,exact
 NewsIndia24x7.in,News India 24x7,850,News India 24x7,jiotv,exact
@@ -464,7 +460,6 @@ NewsXWorld.in,NewsX World,3240,News X World,jiotv,exact
 NHBollyFlix.in,NH BollyFlix,3336,NH BollyFlix,jiotv,exact
 NHBollyRaga.in,NH BollyRaga,3343,NH BollyRaga,jiotv,exact
 NHTamilGold.in,NH Tamil Gold,,,,none
-Nickelodeon.in,Nickelodeon,1226,Nick HD+,jiotv,exact
 NijamTV.in,Nijam TV,3550,Nijam TV,jiotv,exact
 NireekshanaTV.in,Nireekshana TV,,,,none
 NKTV24x7.in,NK TV 24x7,1757,NK TV Plus,jiotv,exact
@@ -624,8 +619,8 @@ SonarBangla.in,Sonar Bangla,3602,Sonar bangla,jiotv,exact
 SoneriCinema.in,Soneri Cinema,,,,none
 SongdewTV.in,Songdew TV,1411,SongDew TV,jiotv,exact
 SonyAath.in,Sony Aath,697,Sony aath,jiotv,exact
-SonyEntertainmentTelevision.in,Sony Entertainment Television,291,SET HD,jiotv,exact
-SonyMax.in,Sony Max,476,Sony Max HD,jiotv,exact
+SonyEntertainmentTelevision.in,Sony Entertainment Television,1396,Set SD,jiotv,exact
+SonyMax.in,Sony Max,289,Sony Max SD,jiotv,exact
 SouthStation.in,South Station,,,,none
 SouthVision.in,South Vision,,,,none
 Spondon.in,Spondon,2435,Spondon,jiotv,exact
@@ -736,10 +731,8 @@ WahPunjabi.in,Wah Punjabi,,,,none
 WayanadVision.in,Wayanad Vision,,,,none
 WayanadVisionMovies.in,Wayanad Vision Movies,,,,none
 WayanadVisionPlus.in,Wayanad Vision Plus,,,,none
-WinTV.in,Win TV,970,Win TV,jiotv,exact
 WION.in,WION,412,Wion,jiotv,exact
 WorldPunjabiTV.in,World Punjabi TV,,,,none
-WOWKidz.in,WOW Kidz,,,,none
 YRFMusic.in,YRF Music,2753,YRF Music,jiotv,exact
 YuppTVVeda.in,YuppTV Veda,,,,none
 ZainabiaChannel.in,Zainabia Channel,,,,none
@@ -751,7 +744,7 @@ Zee24Ghanta.in,Zee 24 Ghanta,464,Zee 24 Ghanta,jiotv,exact
 Zee24Kalak.in,Zee 24 Kalak,929,Zee 24 Kalak,jiotv,exact
 Zee24Taas.in,Zee 24 Taas,442,Zee 24 Taas,jiotv,exact
 ZeeAction.in,Zee Action,488,Zee Action,jiotv,exact
-ZeeBangla.in,Zee Bangla,625,Zee Bangla,jiotv,exact
+ZeeBangla.in,Zee Bangla,1977,Zee Bangla HD,jiotv,exact
 ZeeBharat.in,Zee Bharat,652,Zee Bharat,jiotv,exact
 ZeeBiharJharkhand.in,Zee Bihar Jharkhand,661,Zee Bihar Jharkhand,jiotv,exact
 ZeeBusiness.in,Zee Business,657,Zee Business,jiotv,exact
@@ -764,7 +757,7 @@ ZeeHorrorNights.in,Zee Horror Nights,0-9-9z51072893,zeehorrornights,zee5,exact
 ZeeKannada.in,Zee Kannada,1362,Zee Kannada HD,jiotv,exact
 ZeeKannadaNews.in,Zee Kannada News,2742,Zee Kannada News,jiotv,exact
 ZeeMadhyaPradeshChhattisgarh.in,Zee Madhya Pradesh Chhattisgarh,0-9-zeemadhyapradeshchat,Zee Madhya Pradesh Chhattisgarh,zee5,exact
-ZeeMarathi.in,Zee Marathi,1360,Zee Marathi HD,jiotv,exact
+ZeeMarathi.in,Zee Marathi,445,Zee Marathi,jiotv,exact
 ZeeNews.in,Zee News,504,Zee News,jiotv,exact
 ZeePunjabHaryanaHimachal.in,Zee Punjab Haryana Himachal,,,,none
 ZeeRajasthan.in,Zee Rajasthan,659,Zee Rajasthan,jiotv,exact
